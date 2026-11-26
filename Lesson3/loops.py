@@ -26,3 +26,20 @@ i = 1
 while i <= 10:
     print(i)
     i = i + 1   # i += 1
+
+
+# ======== continue & break ========
+# break: thoát vòng lặp, bỏ qua các lần lặp còn tại
+# continue: bỏ qua lần lặp hiện tại, thực hiện cac lần lặp tiếp theo
+
+print('\nVí dụ break:')
+for i in range(10):
+    if i == 5:
+        break
+    print(i, end = ' ')
+
+print('\nVí dụ continue:')
+for i in range(10):
+    if i == 5:
+        continue
+    print(i, end = ' ')
